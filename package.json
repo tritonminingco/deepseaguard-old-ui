@@ -27,7 +27,7 @@
     "@react-three/drei": "^9.77.0",
     "@react-three/fiber": "^8.13.0",
     "@reduxjs/toolkit": "^2.8.2",
-    "axios": "^1.11.0",
+    "axios": "^1.23.0",
     "chart.js": "^4.3.0",
     "esri-leaflet": "^3.0.17",
     "html2canvas": "^1.4.1",
